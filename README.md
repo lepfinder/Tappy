@@ -6,12 +6,12 @@
   <p><strong>专为 6–12 岁小学生与启蒙儿童设计的免费打字软件 · 零广告 · 免注册登录 · 支持离线安装</strong></p>
 
   <h3>
-    👉 <a href="https://typing.ai.studio"><strong>点击这里进入 Tappy 官网立即练习（https://typing.ai.studio）</strong></a>
+    👉 <a href="https://tappy.xiaonuan.me/"><strong>点击这里进入 Tappy 官网立即练习（https://tappy.xiaonuan.me/）</strong></a>
   </h3>
 
   <p>
-    <a href="https://typing.ai.studio">正式官网 (typing.ai.studio)</a> ·
-    <a href="https://silly-blancmange-791ee3.netlify.app/">备用地址 (Netlify)</a> ·
+    <a href="https://tappy.xiaonuan.me/">正式官网 (tappy.xiaonuan.me)</a> ·
+    <a href="https://typing.ai.studio">备用地址 (typing.ai.studio)</a> ·
     <a href="https://github.com/lepfinder/Tappy/issues">问题反馈与建议</a>
   </p>
 </div>
